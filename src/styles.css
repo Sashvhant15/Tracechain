@@ -142,3 +142,14 @@
     color: var(--color-foreground);
   }
 }
+
+@keyframes scan-move {
+  0% { top: 0%; }
+  50% { top: 92%; }
+  100% { top: 0%; }
+}
+
+.scan-line {
+  animation: scan-move 1.6s ease-in-out infinite;
+  top: 0;
+}
